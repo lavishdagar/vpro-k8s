@@ -32,11 +32,11 @@ initcontainers:
     - -c
 ingress:
   enabled: true
-  host: vprofile.ldinfo.shop
+  host: ***
   servicePort: 8080
 secrets:
-  dbPassword: vprodbpass
-  rmqPassword: guest
+  dbPassword: ***
+  rmqPassword: ***
 dockerregistry:
   enabled: false
   server: ""
